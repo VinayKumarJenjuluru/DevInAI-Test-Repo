@@ -11,6 +11,7 @@ def main():
     print(greet("World"))
     print("This is a test script for the DevInAI-Test-Repo.")
     print("Perfect for testing draft PR functionality!")
+    print("Added this line to demonstrate a simple change for the draft PR.")
 
 
 if __name__ == "__main__":
